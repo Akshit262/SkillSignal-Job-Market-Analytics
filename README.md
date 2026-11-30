@@ -62,7 +62,6 @@ SkillSignal-Job-Market-Analytics/
 ├── README.md
 ├── python/
 ├── tableau/
-├── screenshots/
 ├── reports/
 └── data/
 ```
