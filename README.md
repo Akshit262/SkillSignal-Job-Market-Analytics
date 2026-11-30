@@ -63,7 +63,6 @@ SkillSignal-Job-Market-Analytics/
 ├── python/
 ├── tableau/
 ├── reports/
-└── data/
 ```
 
 ## Limitations
